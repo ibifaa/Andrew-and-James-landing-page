@@ -5,6 +5,9 @@ import Hero from "./components/Hero"
 import About from "./components/About"
 import ImageDiv from "./components/ImageDiv"
 import Slider from "./components/Slider"
+import Testimonial from "./components/Testimonial"
+import Consultation from "./components/Consultation"
+import ImageDivider from "./components/ImageDivider"
 
 
 function App() {
@@ -17,7 +20,10 @@ function App() {
     <About/>
     <ImageDiv/>
     <Services/>
-    <Slider/>
+    <Testimonial/>
+     <Slider/>
+     <Consultation/>
+     <ImageDivider/>
     <Footer/>
       
     </div>

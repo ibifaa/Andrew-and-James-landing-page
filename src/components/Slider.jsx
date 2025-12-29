@@ -7,16 +7,17 @@ function Slider() {
 
     const {nextSlide, prevSlide, currentSlide, data} = useSlider()
   return (
-    <div>
+    <div className='flex flex-col justify-center w-[90%]  md:w-[60%] items-center mx-auto'>
+    <div className='p-[20px] my-[20px] bg-[#F6F6F6] text-center'>
         <div>
-  <h3>{data[currentSlide].content}
+  <h3 className='text-[32px] py-[20px] font-bold'>{data[currentSlide].content}
 
         </h3>
 
-        <p>{data[currentSlide].name}</p>
+        <p className='text-[32px] py-[20px] font-bold'>{data[currentSlide].name}</p>
         </div>
 
-        <div className='flex justify-center items-center gap-[10px]'>
+        <div className='flex justify-center items-center gap-[10px] py-[40px]'>
         <button onClick={prevSlide}>
             <img src={prev} alt="previous arrow" />
         </button>
@@ -38,6 +39,7 @@ function Slider() {
 
         
       
+    </div>
     </div>
   )
 }

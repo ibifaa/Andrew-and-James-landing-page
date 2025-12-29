@@ -2,9 +2,9 @@ import React from 'react'
 
 function About() {
   return (
-    <div className='py-20 px-[80px]'>
+    <div className='py-20 md:px-[80px] px-[20px]'>
         <h1 className='text-4xl font-bold leading-10 py-[40px]'>Welcome to Jones & Brown Legal</h1>
-        <div className='flex gap-[80px]'>
+        <div className='flex flex-col md:flex-row gap-[80px]'>
             <p className='leading-7 text-xl'>
                 Andrew and James Legal stands as a respected and dependable presence within the Los Angeles legal landscape, delivering high-quality legal representation across a broad range of practice areas. More than a law firm, we serve as reliable advisors, committed advocates, and strategic allies focused on protecting our clients’ interests and securing favorable results.
             </p>
