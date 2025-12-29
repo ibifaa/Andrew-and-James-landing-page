@@ -3,7 +3,7 @@ import logo from "../assets/logo.svg"
 
 function Header() {
   return (
-  <header className="bg-[#5A80FC] text-white">
+  <header className="bg-[#5A80FC] text-white w-full">
     <div className=" flex items-center justify-between py-4 px-12">
     <img src={logo} alt="logo" />
     <nav className="space-x-6 text-sm hidden md:flex">

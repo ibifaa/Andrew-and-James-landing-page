@@ -6,7 +6,7 @@ function Services() {
 <div className=" px-6 flex gap-[50px]">
 <h3 className="text-center text-2xl font-semibold mb-10">Our Practice Areas</h3>
 
-<p className='text-6xl w-[50%] tracking-tigher'>Business Formation Contract Drafting Mergers & Acquisitions Property Protection Employment Law Corporate Governance Shareholder Disputes Legal Advisory <p class="text-[#FFF0C4] text-opacity-25">+More</p>
+<p className='text-6xl w-[50%] tracking-tigher'>Business Formation Contract Drafting Mergers & Acquisitions Property Protection Employment Law Corporate Governance Shareholder Disputes Legal Advisory <span className="text-[#FFF0C4] text-opacity-25">+More</span>
 </p>
 
 </div>
