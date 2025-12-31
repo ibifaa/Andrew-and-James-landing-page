@@ -4,7 +4,7 @@ import hero from "../assets/Hero.png";
 function Hero() {
   return (
     <div
-      className="relative h-screen bg-center bg-cover w-full"
+      className="relative h-screen bg-center bg-cover w-full z-50"
       style={{ backgroundImage: `url(${hero})` }}
     >
       {/* Overlay */}

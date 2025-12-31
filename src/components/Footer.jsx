@@ -2,7 +2,7 @@ import React from 'react'
 
 function Footer() {
   return (
-  <footer className="bg-gray-900 text-gray-300 py-10 px-12">
+  <footer className=" text-gray-500 py-10 px-12">
 <div className=" mx-auto  grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 text-sm ">
 <div>
 <h4 className="font-semibold text-white mb-3">Andrew & James Legal</h4>

@@ -11,7 +11,11 @@ function Services() {
 
 <p className='text-4xl md:text-6xl w-[100%] md:w-[50%] tracking-tigher text-[#FFF0C4] text-opacity-25'>+More</p>
 
+<button className='py-7 px-10 text-3xl bg-white text-black rounded-4xl my-[40px]'>Services</button>
+
 </div>
+
+
 
 </section>
   )
